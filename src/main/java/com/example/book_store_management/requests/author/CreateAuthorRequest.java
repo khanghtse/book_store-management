@@ -1,0 +1,13 @@
+package com.example.book_store_management.requests.author;
+
+import lombok.AccessLevel;
+import lombok.Builder;
+import lombok.Data;
+import lombok.experimental.FieldDefaults;
+
+@Data
+@Builder
+@FieldDefaults(level = AccessLevel.PRIVATE)
+public class CreateAuthorRequest {
+    String authorName;
+}
